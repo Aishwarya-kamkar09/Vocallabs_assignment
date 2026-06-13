@@ -1,0 +1,13 @@
+{
+  "name": "outreach-pipeline",
+  "version": "1.0.0",
+  "description": "Automated cold-outreach pipeline: Apollo → Prospeo → Eazyreach → Brevo",
+  "main": "pipeline.js",
+  "scripts": {
+    "start": "node -r dotenv/config pipeline.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.7",
+    "dotenv": "^16.4.1"
+  }
+}
